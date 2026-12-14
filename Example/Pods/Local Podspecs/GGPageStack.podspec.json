@@ -1,9 +1,9 @@
 {
   "name": "GGPageStack",
   "version": "0.1.0",
-  "summary": "A short description of GGPageStack.",
+  "summary": "A reusable pod library",
   "description": "TODO: Add long description of the pod here.",
-  "homepage": "https://github.com/github6022244/GGPageStack",
+  "homepage": "https://github.com/github6022244/GGPageStack.git",
   "license": {
     "type": "MIT",
     "file": "LICENSE"
@@ -16,7 +16,7 @@
     "tag": "0.1.0"
   },
   "platforms": {
-    "ios": "10.0"
+    "ios": "15.0"
   },
   "source_files": "GGPageStack/Classes/**/*"
 }

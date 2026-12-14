@@ -24,6 +24,7 @@
 		71719F9F1E33DC2100824A3D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 71719F9D1E33DC2100824A3D /* LaunchScreen.storyboard */; };
 		873B8AEB1B1F5CCA007FD442 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 873B8AEA1B1F5CCA007FD442 /* Main.storyboard */; };
 		A548B21DFD9342CBCF6EEF47 /* Pods_GGPageStack_Example.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1540879BD7643AD23CCBF0C5 /* Pods_GGPageStack_Example.framework */; };
+		C691F43D30CF86AC00F624C0 /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = C691F43C30CF86AC00F624C0 /* SceneDelegate.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -62,10 +63,12 @@
 		6B42D14AE7B3227C6C9DC2AB /* Pods-GGPageStack_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGPageStack_Example.debug.xcconfig"; path = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example.debug.xcconfig"; sourceTree = "<group>"; };
 		71719F9E1E33DC2100824A3D /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		873B8AEA1B1F5CCA007FD442 /* Main.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = Main.storyboard; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
-		A27271797AD136EA8DAAFA04 /* GGPageStack.podspec */ = {isa = PBXFileReference; includeInIndex = 1; name = GGPageStack.podspec; path = ../GGPageStack.podspec; sourceTree = "<group>"; };
-		AB8CF0E891576800209C49DC /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		A27271797AD136EA8DAAFA04 /* GGPageStack.podspec */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = GGPageStack.podspec; path = ../GGPageStack.podspec; sourceTree = "<group>"; };
+		AB8CF0E891576800209C49DC /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
 		C23EC5CC74D6C870FE26487B /* Pods-GGPageStack_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGPageStack_Tests.release.xcconfig"; path = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		EC63C5D87981CC0725A0FAB1 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; name = README.md; path = ../README.md; sourceTree = "<group>"; };
+		C691F43B30CF86AC00F624C0 /* SceneDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SceneDelegate.h; sourceTree = "<group>"; };
+		C691F43C30CF86AC00F624C0 /* SceneDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = SceneDelegate.m; sourceTree = "<group>"; };
+		EC63C5D87981CC0725A0FAB1 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; name = README.md; path = ../README.md; sourceTree = "<group>"; };
 		ED7308232FA4B64F6120BAC5 /* Pods-GGPageStack_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-GGPageStack_Example.release.xcconfig"; path = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -103,7 +106,6 @@
 				3D6F1BFE2C4D61CE6FF0A639 /* Pods-GGPageStack_Tests.debug.xcconfig */,
 				C23EC5CC74D6C870FE26487B /* Pods-GGPageStack_Tests.release.xcconfig */,
 			);
-			name = Pods;
 			path = Pods;
 			sourceTree = "<group>";
 		};
@@ -152,6 +154,8 @@
 				71719F9D1E33DC2100824A3D /* LaunchScreen.storyboard */,
 				6003F5A8195388D20070C39A /* Images.xcassets */,
 				6003F594195388D20070C39A /* Supporting Files */,
+				C691F43B30CF86AC00F624C0 /* SceneDelegate.h */,
+				C691F43C30CF86AC00F624C0 /* SceneDelegate.m */,
 			);
 			name = "Example for GGPageStack";
 			path = GGPageStack;
@@ -248,6 +252,9 @@
 				LastUpgradeCheck = 0720;
 				ORGANIZATIONNAME = github6022244;
 				TargetAttributes = {
+					6003F589195388D20070C39A = {
+						DevelopmentTeam = T2F27PSC94;
+					};
 					6003F5AD195388D20070C39A = {
 						TestTargetID = 6003F589195388D20070C39A;
 					};
@@ -258,6 +265,7 @@
 			developmentRegion = English;
 			hasScannedForEncodings = 0;
 			knownRegions = (
+				English,
 				en,
 				Base,
 			);
@@ -367,6 +375,7 @@
 				6003F59E195388D20070C39A /* GGPAGESTACKAppDelegate.m in Sources */,
 				6003F5A7195388D20070C39A /* GGPAGESTACKViewController.m in Sources */,
 				6003F59A195388D20070C39A /* main.m in Sources */,
+				C691F43D30CF86AC00F624C0 /* SceneDelegate.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -494,9 +503,11 @@
 			baseConfigurationReference = 6B42D14AE7B3227C6C9DC2AB /* Pods-GGPageStack_Example.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = T2F27PSC94;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "GGPageStack/GGPageStack-Prefix.pch";
 				INFOPLIST_FILE = "GGPageStack/GGPageStack-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -510,9 +521,11 @@
 			baseConfigurationReference = ED7308232FA4B64F6120BAC5 /* Pods-GGPageStack_Example.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				DEVELOPMENT_TEAM = T2F27PSC94;
 				GCC_PRECOMPILE_PREFIX_HEADER = YES;
 				GCC_PREFIX_HEADER = "GGPageStack/GGPageStack-Prefix.pch";
 				INFOPLIST_FILE = "GGPageStack/GGPageStack-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MODULE_NAME = ExampleApp;
 				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.demo.${PRODUCT_NAME:rfc1034identifier}";
 				PRODUCT_NAME = "$(TARGET_NAME)";

@@ -7,27 +7,47 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		012519210B2C95DA5F2E7D8A1ED9AFB7 /* UIViewController+GGPageStackExtra.h in Headers */ = {isa = PBXBuildFile; fileRef = EFCB58531B40D814474988135521E36B /* UIViewController+GGPageStackExtra.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		0C14070DABCE842616D4B01C1AD31CD0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
-		0F4D3C23E7869310BB20DB1D2D24F2D8 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
-		119404A145EC442EEFC0073F79330CD7 /* GGPageStack-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 48B15AF555217F2E149FCA318ED79528 /* GGPageStack-dummy.m */; };
-		17FE9E5031E887A1D8AAB82A6F550618 /* GGPageStack-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8E1B2E58EDB95AA5381362337D394E7B /* GGPageStack-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		132E53BBE60DED8C8D2CF7550F7F0CA3 /* GGPageStackIdentifierMatcher.m in Sources */ = {isa = PBXBuildFile; fileRef = EB3180BA59E73844C94E99821B00AC3D /* GGPageStackIdentifierMatcher.m */; };
+		146FB04D53478C37201AEEC9C673B36F /* UIViewController+GGPageStackIdentifier.h in Headers */ = {isa = PBXBuildFile; fileRef = A47B5FFD0997FB1E59EF33BD37A58F65 /* UIViewController+GGPageStackIdentifier.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		16562934128A938969945A8E6E566CCC /* UIViewController+GGPageStackPopByClass.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E4BB93F2FE6CBFE7AABF762886CB75A /* UIViewController+GGPageStackPopByClass.m */; };
+		34CB2DC9723C1E77963B1068EFE365BC /* UIViewController+GGPageStackPush.m in Sources */ = {isa = PBXBuildFile; fileRef = 824974FF7F4020A5D74C1EBB1A09A9D1 /* UIViewController+GGPageStackPush.m */; };
+		3A4FFB7023CD924C7158519A251FD0FF /* GGPageStackSeekResult.h in Headers */ = {isa = PBXBuildFile; fileRef = C3CC8B6B17DF78222A82E3C8BFEED36D /* GGPageStackSeekResult.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		419D57D7DB8E80215812AA5E0CF5B18D /* UIViewController+GGPageStackPop.h in Headers */ = {isa = PBXBuildFile; fileRef = BA43E54A3CC65D833933AC568583CAEE /* UIViewController+GGPageStackPop.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		451684FE0D8ED4E1BBC2BBB6DF379BED /* GGPageStackSeekResult.m in Sources */ = {isa = PBXBuildFile; fileRef = FD42A54EE763D19AE1282DD1D6FD4924 /* GGPageStackSeekResult.m */; };
+		54E3DED58A126591BB10E38BB7DC69DD /* UIViewController+GGPageStackPopByClass.h in Headers */ = {isa = PBXBuildFile; fileRef = 4DDD7DC95470A582E3B2EF079846ACAC /* UIViewController+GGPageStackPopByClass.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		568FCB6F3DB35AFEDA355C915B8DFCC3 /* Pods-GGPageStack_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C9731F520C07038F1DAF5FAC785CC5E /* Pods-GGPageStack_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
-		7E9DDD5D3FD1AD5A5C500780D5CBD427 /* ReplaceMe.m in Sources */ = {isa = PBXBuildFile; fileRef = D21C49E77898C97CBC7E6A905F7ECC63 /* ReplaceMe.m */; };
+		60D95206DD566B678EF40F105E41B08A /* UIViewController+GGPageStackPopByIdentifier.h in Headers */ = {isa = PBXBuildFile; fileRef = 51217ED805965691C5F2F28C0809FD61 /* UIViewController+GGPageStackPopByIdentifier.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		656392B0BA90160C1CB9EA46DF434090 /* GGPageStackMatcher.m in Sources */ = {isa = PBXBuildFile; fileRef = C532A017855DF2E5900D3DD79069F073 /* GGPageStackMatcher.m */; };
+		6C0F7BA518B7223CA6D6D9085C4AC04D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
+		6F5F4C946621F2B994B85AF8294A4CE9 /* GGPageStackMatcher.h in Headers */ = {isa = PBXBuildFile; fileRef = E87A33856D87947D953491186F48E8FB /* GGPageStackMatcher.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		9728538CC8F0791CD1784E6BF425758D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */; };
+		9AD4084CC8A676424DF6E5A0D279A7BE /* GGPageStackClassMatcher.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D77D97DD609756F45E8455C318C4C02 /* GGPageStackClassMatcher.m */; };
+		A299D247F8CC9E314BBE18347388C2C2 /* GGPageStack-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E5286E202BBD10E3812BB810BA78BE32 /* GGPageStack-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A5E02AD4789D7231F0C516E08419E5D9 /* GGPageStackClassMatcher.h in Headers */ = {isa = PBXBuildFile; fileRef = B7028EC5C43A741B8601C88CD1DC7693 /* GGPageStackClassMatcher.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		AD52CE2832AE69C1948AF38055D80AF1 /* UIViewController+GGPageStackPopByIdentifier.m in Sources */ = {isa = PBXBuildFile; fileRef = 6DD758B3672F84F55CA4362BAE2F5CC9 /* UIViewController+GGPageStackPopByIdentifier.m */; };
+		BCEFD2ED35839A5F51C1FAA944372851 /* UIViewController+GGPageStack.h in Headers */ = {isa = PBXBuildFile; fileRef = 3C303CF9496B2C6BAAF5AAAA8ACBA6B8 /* UIViewController+GGPageStack.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CF284D00F3905DC71886C4C89225CCCF /* GGPageStackIdentifierMatcher.h in Headers */ = {isa = PBXBuildFile; fileRef = 6895FB3AF1DD38B22B840CCA965B8464 /* GGPageStackIdentifierMatcher.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		D4CAF185CF0BBFFF1DF41A43B7A48D4C /* Pods-GGPageStack_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 8FF172E035CE1A6A436419586B0C55C8 /* Pods-GGPageStack_Example-dummy.m */; };
+		D5E1C3A683C943D3E05B5383F78FF065 /* UIViewController+GGPageStackIdentifier.m in Sources */ = {isa = PBXBuildFile; fileRef = 6FCF89D4D1E914F5E8D3EAED8C9E4C28 /* UIViewController+GGPageStackIdentifier.m */; };
+		D9042E9C7A18E63DC9EE8866D8D8FB89 /* UIViewController+GGPageStackPush.h in Headers */ = {isa = PBXBuildFile; fileRef = 269960DD0B56873739B650AE50F2C957 /* UIViewController+GGPageStackPush.h */; settings = {ATTRIBUTES = (Public, ); }; };
 		EA1BB214ED4F1AA76963E36555BE3AB2 /* Pods-GGPageStack_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 5F24F99E630180B4EF5D998DDA4974F6 /* Pods-GGPageStack_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EA676EF4476015F3146AE2A9E100CCB2 /* UIViewController+GGPageStackExtra.m in Sources */ = {isa = PBXBuildFile; fileRef = 9F38B80910EE64382A8D9519780B5DFA /* UIViewController+GGPageStackExtra.m */; };
+		F1A8605441DD3F70A2385742FE63DB76 /* GGPageStack-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 023F826B7056705FBCECFF14B4932477 /* GGPageStack-dummy.m */; };
 		F3C2079D4A7C7AF10E1196923E13C5F3 /* Pods-GGPageStack_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 0BCD3196718093CE7DF50F32650B74B4 /* Pods-GGPageStack_Tests-dummy.m */; };
+		FB99D213DC68A05ED920E4D471606070 /* UIViewController+GGPageStackPop.m in Sources */ = {isa = PBXBuildFile; fileRef = 73C1B952AB67338B00B04AA22439768D /* UIViewController+GGPageStackPop.m */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		155C29AC66E83B74D153DF9B8774F9C8 /* PBXContainerItemProxy */ = {
+		6B10B838AFDC75D4FEF6707E0AD048C8 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 34BCB1619196A08D03D266B882F3A5BA;
 			remoteInfo = GGPageStack;
 		};
-		5F17E77A90414380DCDBF283AF484B72 /* PBXContainerItemProxy */ = {
+		8B9D5145B73E9F76B2E41EAB7C0BE8C2 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
 			proxyType = 1;
@@ -37,39 +57,59 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		023F826B7056705FBCECFF14B4932477 /* GGPageStack-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GGPageStack-dummy.m"; sourceTree = "<group>"; };
 		0BCD3196718093CE7DF50F32650B74B4 /* Pods-GGPageStack_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGPageStack_Tests-dummy.m"; sourceTree = "<group>"; };
 		17C4281878B1BA89271ED7FB1F4376E8 /* Pods-GGPageStack_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGPageStack_Example.release.xcconfig"; sourceTree = "<group>"; };
 		19BF5887B19C990C9D53DC218855BDA1 /* Pods-GGPageStack_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGPageStack_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		269960DD0B56873739B650AE50F2C957 /* UIViewController+GGPageStackPush.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStackPush.h"; path = "GGPageStack/Classes/UIViewController+GGPageStackPush.h"; sourceTree = "<group>"; };
 		2CB74A84DF62E0DBFFA4715EF79E08A1 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
-		300D223D5DFFA11A5D72DB18E178306C /* GGPageStack.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGPageStack.release.xcconfig; sourceTree = "<group>"; };
-		32E44582280498EF4B9B5E26F8F40C64 /* GGPageStack.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GGPageStack.modulemap; sourceTree = "<group>"; };
+		2E4BB93F2FE6CBFE7AABF762886CB75A /* UIViewController+GGPageStackPopByClass.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+GGPageStackPopByClass.m"; path = "GGPageStack/Classes/UIViewController+GGPageStackPopByClass.m"; sourceTree = "<group>"; };
+		300B6A8C287D5A0CA693956517DFEFDE /* GGPageStack-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGPageStack-Info.plist"; sourceTree = "<group>"; };
 		33D91641773DFD55CDEFC25DE46A7D2F /* Pods-GGPageStack_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GGPageStack_Tests.modulemap"; sourceTree = "<group>"; };
 		3586CF2A56059FB8C6F13746D994DB0C /* Pods-GGPageStack_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGPageStack_Tests.debug.xcconfig"; sourceTree = "<group>"; };
-		48B15AF555217F2E149FCA318ED79528 /* GGPageStack-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GGPageStack-dummy.m"; sourceTree = "<group>"; };
+		3C303CF9496B2C6BAAF5AAAA8ACBA6B8 /* UIViewController+GGPageStack.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStack.h"; path = "GGPageStack/Classes/UIViewController+GGPageStack.h"; sourceTree = "<group>"; };
 		4D813ACD4DADF75D5F67C0AB3EB22D70 /* Pods-GGPageStack_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGPageStack_Example.debug.xcconfig"; sourceTree = "<group>"; };
-		518DBBA4300DE66FBAD96AD485A0AD35 /* GGPageStack-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GGPageStack-Info.plist"; sourceTree = "<group>"; };
+		4DDD7DC95470A582E3B2EF079846ACAC /* UIViewController+GGPageStackPopByClass.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStackPopByClass.h"; path = "GGPageStack/Classes/UIViewController+GGPageStackPopByClass.h"; sourceTree = "<group>"; };
+		51217ED805965691C5F2F28C0809FD61 /* UIViewController+GGPageStackPopByIdentifier.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStackPopByIdentifier.h"; path = "GGPageStack/Classes/UIViewController+GGPageStackPopByIdentifier.h"; sourceTree = "<group>"; };
 		524668933154631049CDA89FEBC49F1A /* Pods-GGPageStack_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GGPageStack_Example-frameworks.sh"; sourceTree = "<group>"; };
 		53DBB2571D9303B26EE0E194E7F1F557 /* Pods-GGPageStack_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGPageStack_Example-acknowledgements.plist"; sourceTree = "<group>"; };
 		5608BBE27B239EB4C88E835C60D562E0 /* Pods-GGPageStack_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGPageStack_Example-Info.plist"; sourceTree = "<group>"; };
-		59954499203D145DC6599DA80124F013 /* GGPageStack-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGPageStack-prefix.pch"; sourceTree = "<group>"; };
 		59B6EB103C2241E0D7C01F2BD3477864 /* Pods-GGPageStack_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGPageStack_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
 		5F24F99E630180B4EF5D998DDA4974F6 /* Pods-GGPageStack_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GGPageStack_Tests-umbrella.h"; sourceTree = "<group>"; };
+		6895FB3AF1DD38B22B840CCA965B8464 /* GGPageStackIdentifierMatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGPageStackIdentifierMatcher.h; path = GGPageStack/Classes/GGPageStackIdentifierMatcher.h; sourceTree = "<group>"; };
+		6A01DDFDC3DFCC1D278D937D2B50293C /* GGPageStack.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGPageStack.release.xcconfig; sourceTree = "<group>"; };
+		6D77D97DD609756F45E8455C318C4C02 /* GGPageStackClassMatcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGPageStackClassMatcher.m; path = GGPageStack/Classes/GGPageStackClassMatcher.m; sourceTree = "<group>"; };
 		6DCE1A1EF578E79A3B69F98421D209B3 /* Pods-GGPageStack_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GGPageStack_Tests-Info.plist"; sourceTree = "<group>"; };
-		76D714DA9AE96784212A4B94E0EA1E2C /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		6DD758B3672F84F55CA4362BAE2F5CC9 /* UIViewController+GGPageStackPopByIdentifier.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+GGPageStackPopByIdentifier.m"; path = "GGPageStack/Classes/UIViewController+GGPageStackPopByIdentifier.m"; sourceTree = "<group>"; };
+		6FCF89D4D1E914F5E8D3EAED8C9E4C28 /* UIViewController+GGPageStackIdentifier.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+GGPageStackIdentifier.m"; path = "GGPageStack/Classes/UIViewController+GGPageStackIdentifier.m"; sourceTree = "<group>"; };
+		73C1B952AB67338B00B04AA22439768D /* UIViewController+GGPageStackPop.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+GGPageStackPop.m"; path = "GGPageStack/Classes/UIViewController+GGPageStackPop.m"; sourceTree = "<group>"; };
+		824974FF7F4020A5D74C1EBB1A09A9D1 /* UIViewController+GGPageStackPush.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+GGPageStackPush.m"; path = "GGPageStack/Classes/UIViewController+GGPageStackPush.m"; sourceTree = "<group>"; };
 		8C9731F520C07038F1DAF5FAC785CC5E /* Pods-GGPageStack_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GGPageStack_Example-umbrella.h"; sourceTree = "<group>"; };
-		8E1B2E58EDB95AA5381362337D394E7B /* GGPageStack-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGPageStack-umbrella.h"; sourceTree = "<group>"; };
 		8FF172E035CE1A6A436419586B0C55C8 /* Pods-GGPageStack_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GGPageStack_Example-dummy.m"; sourceTree = "<group>"; };
 		9A7FE3057942E18DBFF14482F4645BF1 /* Pods-GGPageStack_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GGPageStack_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
-		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9F38B80910EE64382A8D9519780B5DFA /* UIViewController+GGPageStackExtra.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIViewController+GGPageStackExtra.m"; path = "GGPageStack/Classes/UIViewController+GGPageStackExtra.m"; sourceTree = "<group>"; };
+		9FC5260CB6764DFDF327C82BEE6D042E /* GGPageStack.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = GGPageStack.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A05E4446851398FF7290D6C0D3C245E7 /* GGPageStack-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGPageStack-prefix.pch"; sourceTree = "<group>"; };
+		A47B5FFD0997FB1E59EF33BD37A58F65 /* UIViewController+GGPageStackIdentifier.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStackIdentifier.h"; path = "GGPageStack/Classes/UIViewController+GGPageStackIdentifier.h"; sourceTree = "<group>"; };
+		A757FCE6CB2C3C2F4AF462726E47E73A /* GGPageStack.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GGPageStack.modulemap; sourceTree = "<group>"; };
 		A918F55ED8046E10D42AB68C681924D5 /* Pods-GGPageStack_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GGPageStack_Tests.release.xcconfig"; sourceTree = "<group>"; };
-		C29FC440F22F6C7FD1E2C4C079616B08 /* GGPageStack.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGPageStack.debug.xcconfig; sourceTree = "<group>"; };
-		C82A11D6D4E2C91151B22455405271CA /* Pods-GGPageStack_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GGPageStack_Tests"; path = Pods_GGPageStack_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		C8E67BCBCB6B345F8689F64F3F43B728 /* GGPageStack */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GGPageStack; path = GGPageStack.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B7028EC5C43A741B8601C88CD1DC7693 /* GGPageStackClassMatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGPageStackClassMatcher.h; path = GGPageStack/Classes/GGPageStackClassMatcher.h; sourceTree = "<group>"; };
+		BA43E54A3CC65D833933AC568583CAEE /* UIViewController+GGPageStackPop.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStackPop.h"; path = "GGPageStack/Classes/UIViewController+GGPageStackPop.h"; sourceTree = "<group>"; };
+		C3CC8B6B17DF78222A82E3C8BFEED36D /* GGPageStackSeekResult.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGPageStackSeekResult.h; path = GGPageStack/Classes/GGPageStackSeekResult.h; sourceTree = "<group>"; };
+		C52A17327FD354C0DF674D6328FDED7A /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		C532A017855DF2E5900D3DD79069F073 /* GGPageStackMatcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGPageStackMatcher.m; path = GGPageStack/Classes/GGPageStackMatcher.m; sourceTree = "<group>"; };
+		C82A11D6D4E2C91151B22455405271CA /* Pods_GGPageStack_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GGPageStack_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C8E67BCBCB6B345F8689F64F3F43B728 /* GGPageStack.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GGPageStack.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		CA90DAA543BED94F50B5BCCD667D80F4 /* Pods-GGPageStack_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GGPageStack_Example.modulemap"; sourceTree = "<group>"; };
-		D21C49E77898C97CBC7E6A905F7ECC63 /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = GGPageStack/Classes/ReplaceMe.m; sourceTree = "<group>"; };
-		D2D9DBB8099A916106CC8DDFEC1C2B24 /* GGPageStack.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GGPageStack.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
-		D60624B38304E35CC90A76FD037EED8F /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
-		DE57A9AFE82209569E863F6468C30132 /* Pods-GGPageStack_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GGPageStack_Example"; path = Pods_GGPageStack_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		D833F95422EBE35A3D1310270624FAE7 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		DE57A9AFE82209569E863F6468C30132 /* Pods_GGPageStack_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GGPageStack_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5286E202BBD10E3812BB810BA78BE32 /* GGPageStack-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GGPageStack-umbrella.h"; sourceTree = "<group>"; };
+		E87A33856D87947D953491186F48E8FB /* GGPageStackMatcher.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GGPageStackMatcher.h; path = GGPageStack/Classes/GGPageStackMatcher.h; sourceTree = "<group>"; };
+		EB3180BA59E73844C94E99821B00AC3D /* GGPageStackIdentifierMatcher.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGPageStackIdentifierMatcher.m; path = GGPageStack/Classes/GGPageStackIdentifierMatcher.m; sourceTree = "<group>"; };
+		EE7885A845FA8D0BD49DE117380D0F1C /* GGPageStack.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GGPageStack.debug.xcconfig; sourceTree = "<group>"; };
+		EFCB58531B40D814474988135521E36B /* UIViewController+GGPageStackExtra.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIViewController+GGPageStackExtra.h"; path = "GGPageStack/Classes/UIViewController+GGPageStackExtra.h"; sourceTree = "<group>"; };
+		FD42A54EE763D19AE1282DD1D6FD4924 /* GGPageStackSeekResult.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GGPageStackSeekResult.m; path = GGPageStack/Classes/GGPageStackSeekResult.m; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -81,14 +121,6 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5BB3430742F41155FAE3CD742799FBEB /* Frameworks */ = {
-			isa = PBXFrameworksBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				0F4D3C23E7869310BB20DB1D2D24F2D8 /* Foundation.framework in Frameworks */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
 		7B7EB903F9B1BDED7AFD913F18F41F69 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -97,28 +129,30 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A48E481CD322D2F70625D18E1B8B8B50 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C0F7BA518B7223CA6D6D9085C4AC04D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		16DD4C184B9EBAE1E8727A49E8AB12CE /* GGPageStack */ = {
+		0CD826FCA6A0489E9B95B229541A6310 /* Support Files */ = {
 			isa = PBXGroup;
 			children = (
-				D21C49E77898C97CBC7E6A905F7ECC63 /* ReplaceMe.m */,
-				1A31D914C957BE842084F8728AD21E4F /* Pod */,
-				A91030A9F68B99106BEC6F7AFD21D47E /* Support Files */,
+				A757FCE6CB2C3C2F4AF462726E47E73A /* GGPageStack.modulemap */,
+				023F826B7056705FBCECFF14B4932477 /* GGPageStack-dummy.m */,
+				300B6A8C287D5A0CA693956517DFEFDE /* GGPageStack-Info.plist */,
+				A05E4446851398FF7290D6C0D3C245E7 /* GGPageStack-prefix.pch */,
+				E5286E202BBD10E3812BB810BA78BE32 /* GGPageStack-umbrella.h */,
+				EE7885A845FA8D0BD49DE117380D0F1C /* GGPageStack.debug.xcconfig */,
+				6A01DDFDC3DFCC1D278D937D2B50293C /* GGPageStack.release.xcconfig */,
 			);
-			name = GGPageStack;
-			path = ../..;
-			sourceTree = "<group>";
-		};
-		1A31D914C957BE842084F8728AD21E4F /* Pod */ = {
-			isa = PBXGroup;
-			children = (
-				D2D9DBB8099A916106CC8DDFEC1C2B24 /* GGPageStack.podspec */,
-				D60624B38304E35CC90A76FD037EED8F /* LICENSE */,
-				76D714DA9AE96784212A4B94E0EA1E2C /* README.md */,
-			);
-			name = Pod;
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GGPageStack";
 			sourceTree = "<group>";
 		};
 		42AF8F1E1BED7C0377C5E64C9B4A3058 /* Pods-GGPageStack_Tests */ = {
@@ -135,6 +169,16 @@
 			);
 			name = "Pods-GGPageStack_Tests";
 			path = "Target Support Files/Pods-GGPageStack_Tests";
+			sourceTree = "<group>";
+		};
+		582ECD069637A23B534F3C297A76711E /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				9FC5260CB6764DFDF327C82BEE6D042E /* GGPageStack.podspec */,
+				C52A17327FD354C0DF674D6328FDED7A /* LICENSE */,
+				D833F95422EBE35A3D1310270624FAE7 /* README.md */,
+			);
+			name = Pod;
 			sourceTree = "<group>";
 		};
 		7AECBA61365544F357B06DE1C8710425 /* iOS */ = {
@@ -154,27 +198,43 @@
 			name = "Targets Support Files";
 			sourceTree = "<group>";
 		};
-		A91030A9F68B99106BEC6F7AFD21D47E /* Support Files */ = {
+		9286471B0DA3F7FE90CEA533F2A2DAE4 /* GGPageStack */ = {
 			isa = PBXGroup;
 			children = (
-				32E44582280498EF4B9B5E26F8F40C64 /* GGPageStack.modulemap */,
-				48B15AF555217F2E149FCA318ED79528 /* GGPageStack-dummy.m */,
-				518DBBA4300DE66FBAD96AD485A0AD35 /* GGPageStack-Info.plist */,
-				59954499203D145DC6599DA80124F013 /* GGPageStack-prefix.pch */,
-				8E1B2E58EDB95AA5381362337D394E7B /* GGPageStack-umbrella.h */,
-				C29FC440F22F6C7FD1E2C4C079616B08 /* GGPageStack.debug.xcconfig */,
-				300D223D5DFFA11A5D72DB18E178306C /* GGPageStack.release.xcconfig */,
+				B7028EC5C43A741B8601C88CD1DC7693 /* GGPageStackClassMatcher.h */,
+				6D77D97DD609756F45E8455C318C4C02 /* GGPageStackClassMatcher.m */,
+				6895FB3AF1DD38B22B840CCA965B8464 /* GGPageStackIdentifierMatcher.h */,
+				EB3180BA59E73844C94E99821B00AC3D /* GGPageStackIdentifierMatcher.m */,
+				E87A33856D87947D953491186F48E8FB /* GGPageStackMatcher.h */,
+				C532A017855DF2E5900D3DD79069F073 /* GGPageStackMatcher.m */,
+				C3CC8B6B17DF78222A82E3C8BFEED36D /* GGPageStackSeekResult.h */,
+				FD42A54EE763D19AE1282DD1D6FD4924 /* GGPageStackSeekResult.m */,
+				3C303CF9496B2C6BAAF5AAAA8ACBA6B8 /* UIViewController+GGPageStack.h */,
+				EFCB58531B40D814474988135521E36B /* UIViewController+GGPageStackExtra.h */,
+				9F38B80910EE64382A8D9519780B5DFA /* UIViewController+GGPageStackExtra.m */,
+				A47B5FFD0997FB1E59EF33BD37A58F65 /* UIViewController+GGPageStackIdentifier.h */,
+				6FCF89D4D1E914F5E8D3EAED8C9E4C28 /* UIViewController+GGPageStackIdentifier.m */,
+				BA43E54A3CC65D833933AC568583CAEE /* UIViewController+GGPageStackPop.h */,
+				73C1B952AB67338B00B04AA22439768D /* UIViewController+GGPageStackPop.m */,
+				4DDD7DC95470A582E3B2EF079846ACAC /* UIViewController+GGPageStackPopByClass.h */,
+				2E4BB93F2FE6CBFE7AABF762886CB75A /* UIViewController+GGPageStackPopByClass.m */,
+				51217ED805965691C5F2F28C0809FD61 /* UIViewController+GGPageStackPopByIdentifier.h */,
+				6DD758B3672F84F55CA4362BAE2F5CC9 /* UIViewController+GGPageStackPopByIdentifier.m */,
+				269960DD0B56873739B650AE50F2C957 /* UIViewController+GGPageStackPush.h */,
+				824974FF7F4020A5D74C1EBB1A09A9D1 /* UIViewController+GGPageStackPush.m */,
+				582ECD069637A23B534F3C297A76711E /* Pod */,
+				0CD826FCA6A0489E9B95B229541A6310 /* Support Files */,
 			);
-			name = "Support Files";
-			path = "Example/Pods/Target Support Files/GGPageStack";
+			name = GGPageStack;
+			path = ../..;
 			sourceTree = "<group>";
 		};
 		AF20A8D2060C1C60DCCB29A6C30FD1F5 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				C8E67BCBCB6B345F8689F64F3F43B728 /* GGPageStack */,
-				DE57A9AFE82209569E863F6468C30132 /* Pods-GGPageStack_Example */,
-				C82A11D6D4E2C91151B22455405271CA /* Pods-GGPageStack_Tests */,
+				C8E67BCBCB6B345F8689F64F3F43B728 /* GGPageStack.framework */,
+				DE57A9AFE82209569E863F6468C30132 /* Pods_GGPageStack_Example.framework */,
+				C82A11D6D4E2C91151B22455405271CA /* Pods_GGPageStack_Tests.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -196,11 +256,19 @@
 			path = "Target Support Files/Pods-GGPageStack_Example";
 			sourceTree = "<group>";
 		};
+		CE2B54837C80753A24E395306F68D471 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9286471B0DA3F7FE90CEA533F2A2DAE4 /* GGPageStack */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
 		CF1408CF629C7361332E53B88F7BD30C = {
 			isa = PBXGroup;
 			children = (
 				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
-				DE3CAC18DA372BE87834546B36131055 /* Development Pods */,
+				CE2B54837C80753A24E395306F68D471 /* Development Pods */,
 				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
 				AF20A8D2060C1C60DCCB29A6C30FD1F5 /* Products */,
 				8AB1C7B5563F317666D9D41601323012 /* Targets Support Files */,
@@ -215,30 +283,33 @@
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		DE3CAC18DA372BE87834546B36131055 /* Development Pods */ = {
-			isa = PBXGroup;
-			children = (
-				16DD4C184B9EBAE1E8727A49E8AB12CE /* GGPageStack */,
-			);
-			name = "Development Pods";
-			sourceTree = "<group>";
-		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
+		48BED361E1188D1A551DB1861382FA48 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A299D247F8CC9E314BBE18347388C2C2 /* GGPageStack-umbrella.h in Headers */,
+				A5E02AD4789D7231F0C516E08419E5D9 /* GGPageStackClassMatcher.h in Headers */,
+				CF284D00F3905DC71886C4C89225CCCF /* GGPageStackIdentifierMatcher.h in Headers */,
+				6F5F4C946621F2B994B85AF8294A4CE9 /* GGPageStackMatcher.h in Headers */,
+				3A4FFB7023CD924C7158519A251FD0FF /* GGPageStackSeekResult.h in Headers */,
+				BCEFD2ED35839A5F51C1FAA944372851 /* UIViewController+GGPageStack.h in Headers */,
+				012519210B2C95DA5F2E7D8A1ED9AFB7 /* UIViewController+GGPageStackExtra.h in Headers */,
+				146FB04D53478C37201AEEC9C673B36F /* UIViewController+GGPageStackIdentifier.h in Headers */,
+				419D57D7DB8E80215812AA5E0CF5B18D /* UIViewController+GGPageStackPop.h in Headers */,
+				54E3DED58A126591BB10E38BB7DC69DD /* UIViewController+GGPageStackPopByClass.h in Headers */,
+				60D95206DD566B678EF40F105E41B08A /* UIViewController+GGPageStackPopByIdentifier.h in Headers */,
+				D9042E9C7A18E63DC9EE8866D8D8FB89 /* UIViewController+GGPageStackPush.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		4CD667ED7E3EBE2B32B7B15B2834F01A /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 				EA1BB214ED4F1AA76963E36555BE3AB2 /* Pods-GGPageStack_Tests-umbrella.h in Headers */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		789F94BAE524187A0D919E465550F86B /* Headers */ = {
-			isa = PBXHeadersBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				17FE9E5031E887A1D8AAB82A6F550618 /* GGPageStack-umbrella.h in Headers */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -255,12 +326,12 @@
 /* Begin PBXNativeTarget section */
 		34BCB1619196A08D03D266B882F3A5BA /* GGPageStack */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = D21D5726291D9C3751DD29BDC56D9A5E /* Build configuration list for PBXNativeTarget "GGPageStack" */;
+			buildConfigurationList = 464C8019500768F71BE202A18DC414D6 /* Build configuration list for PBXNativeTarget "GGPageStack" */;
 			buildPhases = (
-				789F94BAE524187A0D919E465550F86B /* Headers */,
-				ED28349652DA529A0A5BC7364EC35CFB /* Sources */,
-				5BB3430742F41155FAE3CD742799FBEB /* Frameworks */,
-				C9796044CF067A89E98182A98B78F0B3 /* Resources */,
+				48BED361E1188D1A551DB1861382FA48 /* Headers */,
+				F76062A81408876022750385B1D3870E /* Sources */,
+				A48E481CD322D2F70625D18E1B8B8B50 /* Frameworks */,
+				0C58FA4C154E8341D0AF7D9644ED7BA3 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -268,7 +339,7 @@
 			);
 			name = GGPageStack;
 			productName = GGPageStack;
-			productReference = C8E67BCBCB6B345F8689F64F3F43B728 /* GGPageStack */;
+			productReference = C8E67BCBCB6B345F8689F64F3F43B728 /* GGPageStack.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		58B133A286E713A32A2101FF1C9EE5C3 /* Pods-GGPageStack_Tests */ = {
@@ -283,11 +354,11 @@
 			buildRules = (
 			);
 			dependencies = (
-				9C78CE9F219F7A4286FA2F1D73D1E905 /* PBXTargetDependency */,
+				97A9F1A98C0F63775691BD34599035DD /* PBXTargetDependency */,
 			);
 			name = "Pods-GGPageStack_Tests";
 			productName = Pods_GGPageStack_Tests;
-			productReference = C82A11D6D4E2C91151B22455405271CA /* Pods-GGPageStack_Tests */;
+			productReference = C82A11D6D4E2C91151B22455405271CA /* Pods_GGPageStack_Tests.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		9F796C2E827A8E0E82FFD4A5B2C5D73E /* Pods-GGPageStack_Example */ = {
@@ -302,11 +373,11 @@
 			buildRules = (
 			);
 			dependencies = (
-				FAA76359C3F0992BF81FF62157001C1C /* PBXTargetDependency */,
+				EA62EAC214D3D0821EC361D0F46FE758 /* PBXTargetDependency */,
 			);
 			name = "Pods-GGPageStack_Example";
 			productName = Pods_GGPageStack_Example;
-			productReference = DE57A9AFE82209569E863F6468C30132 /* Pods-GGPageStack_Example */;
+			productReference = DE57A9AFE82209569E863F6468C30132 /* Pods_GGPageStack_Example.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
@@ -327,8 +398,6 @@
 				en,
 			);
 			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
-			minimizedProjectReferenceProxies = 0;
-			preferredProjectObjectVersion = 100;
 			productRefGroup = AF20A8D2060C1C60DCCB29A6C30FD1F5 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -341,6 +410,13 @@
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
+		0C58FA4C154E8341D0AF7D9644ED7BA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		421CB4EC3798896F524D29C1AE63C35E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -349,13 +425,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		6DAB74A2F47B9C21D1869416BEAD2023 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		C9796044CF067A89E98182A98B78F0B3 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -381,206 +450,48 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		ED28349652DA529A0A5BC7364EC35CFB /* Sources */ = {
+		F76062A81408876022750385B1D3870E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				119404A145EC442EEFC0073F79330CD7 /* GGPageStack-dummy.m in Sources */,
-				7E9DDD5D3FD1AD5A5C500780D5CBD427 /* ReplaceMe.m in Sources */,
+				F1A8605441DD3F70A2385742FE63DB76 /* GGPageStack-dummy.m in Sources */,
+				9AD4084CC8A676424DF6E5A0D279A7BE /* GGPageStackClassMatcher.m in Sources */,
+				132E53BBE60DED8C8D2CF7550F7F0CA3 /* GGPageStackIdentifierMatcher.m in Sources */,
+				656392B0BA90160C1CB9EA46DF434090 /* GGPageStackMatcher.m in Sources */,
+				451684FE0D8ED4E1BBC2BBB6DF379BED /* GGPageStackSeekResult.m in Sources */,
+				EA676EF4476015F3146AE2A9E100CCB2 /* UIViewController+GGPageStackExtra.m in Sources */,
+				D5E1C3A683C943D3E05B5383F78FF065 /* UIViewController+GGPageStackIdentifier.m in Sources */,
+				FB99D213DC68A05ED920E4D471606070 /* UIViewController+GGPageStackPop.m in Sources */,
+				16562934128A938969945A8E6E566CCC /* UIViewController+GGPageStackPopByClass.m in Sources */,
+				AD52CE2832AE69C1948AF38055D80AF1 /* UIViewController+GGPageStackPopByIdentifier.m in Sources */,
+				34CB2DC9723C1E77963B1068EFE365BC /* UIViewController+GGPageStackPush.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		9C78CE9F219F7A4286FA2F1D73D1E905 /* PBXTargetDependency */ = {
+		97A9F1A98C0F63775691BD34599035DD /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = "Pods-GGPageStack_Example";
 			target = 9F796C2E827A8E0E82FFD4A5B2C5D73E /* Pods-GGPageStack_Example */;
-			targetProxy = 5F17E77A90414380DCDBF283AF484B72 /* PBXContainerItemProxy */;
+			targetProxy = 8B9D5145B73E9F76B2E41EAB7C0BE8C2 /* PBXContainerItemProxy */;
 		};
-		FAA76359C3F0992BF81FF62157001C1C /* PBXTargetDependency */ = {
+		EA62EAC214D3D0821EC361D0F46FE758 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = GGPageStack;
 			target = 34BCB1619196A08D03D266B882F3A5BA /* GGPageStack */;
-			targetProxy = 155C29AC66E83B74D153DF9B8774F9C8 /* PBXContainerItemProxy */;
+			targetProxy = 6B10B838AFDC75D4FEF6707E0AD048C8 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		1D6FB4E14662B3A904EF39BC184592F5 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 4D813ACD4DADF75D5F67C0AB3EB22D70 /* Pods-GGPageStack_Example.debug.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		559CAA7D9E0184C5D4846746561F1A01 /* Release */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = 17C4281878B1BA89271ED7FB1F4376E8 /* Pods-GGPageStack_Example.release.xcconfig */;
-			buildSettings = {
-				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example.modulemap";
-				OTHER_LDFLAGS = "";
-				OTHER_LIBTOOLFLAGS = "";
-				PODS_ROOT = "$(SRCROOT)";
-				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ALWAYS_SEARCH_USER_PATHS = NO;
-				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
-				CLANG_ANALYZER_NONNULL = YES;
-				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
-				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
-				CLANG_CXX_LIBRARY = "libc++";
-				CLANG_ENABLE_MODULES = YES;
-				CLANG_ENABLE_OBJC_ARC = YES;
-				CLANG_ENABLE_OBJC_WEAK = YES;
-				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
-				CLANG_WARN_BOOL_CONVERSION = YES;
-				CLANG_WARN_COMMA = YES;
-				CLANG_WARN_CONSTANT_CONVERSION = YES;
-				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
-				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
-				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
-				CLANG_WARN_EMPTY_BODY = YES;
-				CLANG_WARN_ENUM_CONVERSION = YES;
-				CLANG_WARN_INFINITE_RECURSION = YES;
-				CLANG_WARN_INT_CONVERSION = YES;
-				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
-				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
-				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
-				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
-				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
-				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
-				CLANG_WARN_STRICT_PROTOTYPES = YES;
-				CLANG_WARN_SUSPICIOUS_MOVE = YES;
-				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CLANG_WARN_UNREACHABLE_CODE = YES;
-				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
-				COPY_PHASE_STRIP = NO;
-				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
-				ENABLE_NS_ASSERTIONS = NO;
-				ENABLE_STRICT_OBJC_MSGSEND = YES;
-				GCC_C_LANGUAGE_STANDARD = gnu11;
-				GCC_NO_COMMON_BLOCKS = YES;
-				GCC_PREPROCESSOR_DEFINITIONS = (
-					"POD_CONFIGURATION_RELEASE=1",
-					"$(inherited)",
-				);
-				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
-				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
-				GCC_WARN_UNDECLARED_SELECTOR = YES;
-				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
-				GCC_WARN_UNUSED_FUNCTION = YES;
-				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				MTL_ENABLE_DEBUG_INFO = NO;
-				MTL_FAST_MATH = YES;
-				PRODUCT_NAME = "$(TARGET_NAME)";
-				STRIP_INSTALLED_PRODUCT = NO;
-				SWIFT_COMPILATION_MODE = wholemodule;
-				SWIFT_OPTIMIZATION_LEVEL = "-O";
-				SWIFT_VERSION = 5.0;
-				SYMROOT = "${SRCROOT}/../build";
-			};
-			name = Release;
-		};
-		8E655128B0DC47F8781AB9F7E7D79298 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = C29FC440F22F6C7FD1E2C4C079616B08 /* GGPageStack.debug.xcconfig */;
-			buildSettings = {
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/GGPageStack/GGPageStack-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/GGPageStack/GGPageStack-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/GGPageStack/GGPageStack.modulemap";
-				PRODUCT_MODULE_NAME = GGPageStack;
-				PRODUCT_NAME = GGPageStack;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 4.0;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		A63EEA9C0F5B8B588315C1E711355849 /* Release */ = {
+		400AB72FD9EADD469A187DC58A7BC7D4 /* Release */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = A918F55ED8046E10D42AB68C681924D5 /* Pods-GGPageStack_Tests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -594,7 +505,7 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
 				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests.modulemap";
@@ -612,7 +523,117 @@
 			};
 			name = Release;
 		};
-		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+		42E002A03DAD68F34D2EA773686C0A72 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 17C4281878B1BA89271ED7FB1F4376E8 /* Pods-GGPageStack_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		45CC806FFBCEAA922B40E3FFEEDA010B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6A01DDFDC3DFCC1D278D937D2B50293C /* GGPageStack.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/GGPageStack/GGPageStack-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/GGPageStack/GGPageStack-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GGPageStack/GGPageStack.modulemap";
+				PRODUCT_MODULE_NAME = GGPageStack;
+				PRODUCT_NAME = GGPageStack;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		737007CE2F87A877E97106A6AEB8C9DE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3586CF2A56059FB8C6F13746D994DB0C /* Pods-GGPageStack_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -665,7 +686,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -678,11 +699,73 @@
 			};
 			name = Debug;
 		};
-		D2D1212D244A92BE6D2B2E3D669EAAE0 /* Debug */ = {
+		9553C89E183877A5CB2F3C6801BEC129 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 3586CF2A56059FB8C6F13746D994DB0C /* Pods-GGPageStack_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		B4BB597533AB6E9EE0FFF3D494D65458 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4D813ACD4DADF75D5F67C0AB3EB22D70 /* Pods-GGPageStack_Example.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -694,12 +777,12 @@
 				DYLIB_INSTALL_NAME_BASE = "@rpath";
 				ENABLE_MODULE_VERIFIER = NO;
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests-Info.plist";
+				INFOPLIST_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MACH_O_TYPE = staticlib;
-				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Tests/Pods-GGPageStack_Tests.modulemap";
+				MODULEMAP_FILE = "Target Support Files/Pods-GGPageStack_Example/Pods-GGPageStack_Example.modulemap";
 				OTHER_LDFLAGS = "";
 				OTHER_LIBTOOLFLAGS = "";
 				PODS_ROOT = "$(SRCROOT)";
@@ -713,10 +796,11 @@
 			};
 			name = Debug;
 		};
-		ED38B6740DAA086620E5713C3BA1EC02 /* Release */ = {
+		B9745C3C5BF79E5C196E15B7E79EB451 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 300D223D5DFFA11A5D72DB18E178306C /* GGPageStack.release.xcconfig */;
+			baseConfigurationReference = EE7885A845FA8D0BD49DE117380D0F1C /* GGPageStack.debug.xcconfig */;
 			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
 				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
@@ -732,7 +816,7 @@
 				GENERATE_INFOPLIST_FILE = NO;
 				INFOPLIST_FILE = "Target Support Files/GGPageStack/GGPageStack-Info.plist";
 				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
 				MODULEMAP_FILE = "Target Support Files/GGPageStack/GGPageStack.modulemap";
 				PRODUCT_MODULE_NAME = GGPageStack;
@@ -743,11 +827,10 @@
 				SWIFT_INSTALL_OBJC_HEADER = YES;
 				SWIFT_VERSION = 4.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -755,8 +838,17 @@
 		0C8FA6DE65DFE6F547BE7A881C2F164B /* Build configuration list for PBXNativeTarget "Pods-GGPageStack_Tests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D2D1212D244A92BE6D2B2E3D669EAAE0 /* Debug */,
-				A63EEA9C0F5B8B588315C1E711355849 /* Release */,
+				737007CE2F87A877E97106A6AEB8C9DE /* Debug */,
+				400AB72FD9EADD469A187DC58A7BC7D4 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		464C8019500768F71BE202A18DC414D6 /* Build configuration list for PBXNativeTarget "GGPageStack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B9745C3C5BF79E5C196E15B7E79EB451 /* Debug */,
+				45CC806FFBCEAA922B40E3FFEEDA010B /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -764,8 +856,8 @@
 		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
-				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+				90D4D09BCB6A4660E43ACBE9ECB6FE9A /* Debug */,
+				9553C89E183877A5CB2F3C6801BEC129 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -773,17 +865,8 @@
 		5AB3EBF5D4058C15A3BBC4339D839752 /* Build configuration list for PBXNativeTarget "Pods-GGPageStack_Example" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				1D6FB4E14662B3A904EF39BC184592F5 /* Debug */,
-				559CAA7D9E0184C5D4846746561F1A01 /* Release */,
-			);
-			defaultConfigurationIsVisible = 0;
-			defaultConfigurationName = Release;
-		};
-		D21D5726291D9C3751DD29BDC56D9A5E /* Build configuration list for PBXNativeTarget "GGPageStack" */ = {
-			isa = XCConfigurationList;
-			buildConfigurations = (
-				8E655128B0DC47F8781AB9F7E7D79298 /* Debug */,
-				ED38B6740DAA086620E5713C3BA1EC02 /* Release */,
+				B4BB597533AB6E9EE0FFF3D494D65458 /* Debug */,
+				42E002A03DAD68F34D2EA773686C0A72 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
