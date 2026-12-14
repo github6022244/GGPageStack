@@ -1,0 +1,6 @@
+framework module Pods_GGPageStack_Tests {
+  umbrella header "Pods-GGPageStack_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

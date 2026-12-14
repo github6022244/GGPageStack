@@ -1,0 +1,6 @@
+framework module GGPageStack {
+  umbrella header "GGPageStack-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,16 @@
+PODS:
+  - GGPageStack (0.1.0)
+
+DEPENDENCIES:
+  - GGPageStack (from `../`)
+
+EXTERNAL SOURCES:
+  GGPageStack:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  GGPageStack: 06425ea40ede5c654665794b5992e9c6c5168aa0
+
+PODFILE CHECKSUM: 9a6d30be4fe76732177976069dd22b71c6465b35
+
+COCOAPODS: 1.17.0
