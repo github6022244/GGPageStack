@@ -8,8 +8,8 @@
 
 Pod::Spec.new do |s|
   s.name             = 'GGPageStack'
-  s.version          = '0.1.0'
-  s.summary          = 'A reusable pod library'
+  s.version          = '1.0.0'
+  s.summary          = 'GGPageStack，轻量页面栈操作组件，管理push/present页面回溯，无router，适配多Scene、iPad分屏'
 
 # This description is used to generate tags and improve search results.
 #   * Think: What does it do? Why did you write it? What is the focus?
@@ -18,10 +18,12 @@ Pod::Spec.new do |s|
 #   * Finally, don't worry about the indent, CocoaPods strips it!
 
   s.description      = <<-DESC
-GGPageStack是管理导航栏栈,present栈的工具
+  GGPageStack 是轻量页面栈组件，负责页面入栈、出栈、栈内搜寻回溯，
+  只遍历navigationController.viewControllers + presentedViewController链路，
+  支持按类名、自定义identifier回退页面，兼容OC老项目。
                        DESC
 
-  s.homepage         = 'https://github.com/github6022244/GGPageStack.git'
+  s.homepage         = 'https://github.com/github6022244/GGPageStack'
   # s.screenshots     = 'www.example.com/screenshots_1', 'www.example.com/screenshots_2'
   s.license          = { :type => 'MIT', :file => 'LICENSE' }
   s.author           = { 'github6022244' => '1563084860@qq.com' }
@@ -37,6 +39,6 @@ GGPageStack是管理导航栏栈,present栈的工具
   # }
 
   # s.public_header_files = 'Pod/Classes/**/*.h'
-  # s.frameworks = 'UIKit', 'MapKit'
+  s.frameworks = 'UIKit'
   # s.dependency 'AFNetworking', '~> 2.3'
 end

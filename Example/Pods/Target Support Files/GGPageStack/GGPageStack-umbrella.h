@@ -14,7 +14,7 @@
 #import "GGPageStackIdentifierMatcher.h"
 #import "GGPageStackMatcher.h"
 #import "GGPageStackSeekResult.h"
-#import "UIViewController+GG.h"
+#import "UIViewController+GGPageStack.h"
 #import "UIViewController+GGPageStackExtra.h"
 #import "UIViewController+GGPageStackIdentifier.h"
 #import "UIViewController+GGPageStackPop.h"

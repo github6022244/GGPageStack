@@ -1,9 +1,9 @@
 {
   "name": "GGPageStack",
-  "version": "0.1.0",
-  "summary": "A reusable pod library",
-  "description": "TODO: Add long description of the pod here.",
-  "homepage": "https://github.com/github6022244/GGPageStack.git",
+  "version": "1.0.0",
+  "summary": "GGPageStack，轻量页面栈操作组件，管理push/present页面回溯，无router，适配多Scene、iPad分屏",
+  "description": "GGPageStack 是轻量页面栈组件，负责页面入栈、出栈、栈内搜寻回溯，\n只遍历navigationController.viewControllers + presentedViewController链路，\n支持按类名、自定义identifier回退页面，兼容OC老项目。",
+  "homepage": "https://github.com/github6022244/GGPageStack",
   "license": {
     "type": "MIT",
     "file": "LICENSE"
@@ -13,10 +13,11 @@
   },
   "source": {
     "git": "https://github.com/github6022244/GGPageStack.git",
-    "tag": "0.1.0"
+    "tag": "1.0.0"
   },
   "platforms": {
     "ios": "15.0"
   },
-  "source_files": "GGPageStack/Classes/**/*"
+  "source_files": "GGPageStack/Classes/**/*",
+  "frameworks": "UIKit"
 }

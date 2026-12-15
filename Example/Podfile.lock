@@ -1,5 +1,5 @@
 PODS:
-  - GGPageStack (0.1.0)
+  - GGPageStack (1.0.0)
 
 DEPENDENCIES:
   - GGPageStack (from `../`)
@@ -9,7 +9,7 @@ EXTERNAL SOURCES:
     :path: "../"
 
 SPEC CHECKSUMS:
-  GGPageStack: 6b8ae33a39d76ba99597fd453e3d8094e0252b56
+  GGPageStack: 7c1d831d20be9282af6ae264a29636e509a7b98a
 
 PODFILE CHECKSUM: fb39fbb8aa161b45e96b6167a03b46cb8ed85b7f
 
